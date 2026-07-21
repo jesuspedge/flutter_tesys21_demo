@@ -1,0 +1,27 @@
+# Native splash generation. Run: dart run flutter_native_splash:create
+#
+# Source images are design deliverables — see assets/branding/README.md for the
+# canvas sizes and safe zones they must satisfy.
+#
+# The color below duplicates AppColors.primary
+# (packages/app_ui/lib/src/colors/app_colors.dart) because Gradle and Xcode
+# cannot resolve a Dart constant. Keep the two in sync.
+flutter_native_splash:
+  color: "#dc0a2d"
+  # Same red in dark mode — the default would otherwise flash black.
+  color_dark: "#dc0a2d"
+  image: assets/branding/splash_logo.png
+  image_dark: assets/branding/splash_logo.png
+
+  android: true
+  ios: true
+  web: false
+
+  android_gravity: center
+  ios_content_mode: center
+
+  android_12:
+    image: assets/branding/splash_icon_android12.png
+    image_dark: assets/branding/splash_icon_android12.png
+    icon_background_color: "#dc0a2d"
+    icon_background_color_dark: "#dc0a2d"

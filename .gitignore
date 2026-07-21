@@ -1,0 +1,74 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# --- Project-specific ---
+
+# Build and coverage output from the packages under packages/ — the stock rules
+# above are anchored to the repo root.
+**/build/
+coverage/
+
+# Generated localizations. `flutter pub get` regenerates these because
+# pubspec.yaml sets `generate: true` (see l10n.yaml for the output path).
+#
+# Note the deliberate asymmetry: the *.g.dart files produced by build_runner
+# are committed instead, so the project runs straight after a clone. See the
+# "A note on generated files" section in README.md.
+lib/l10n/gen/
+
+# Kotlin 2.x build directory (postdates android/.gitignore).
+android/.kotlin/
+
+# The packages under packages/ are consumed only from this repo by path, so
+# the app's root pubspec.lock is the single source of truth for resolved
+# versions.
+packages/*/pubspec.lock
+
+# Local dependency overrides must never be committed.
+pubspec_overrides.yaml
+
+# Per-machine tooling state.
+.fvm/

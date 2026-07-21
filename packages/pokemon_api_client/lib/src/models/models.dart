@@ -1,0 +1,9 @@
+export 'flavor_text_entry.dart';
+export 'named_api_resource.dart';
+export 'pokemon_detail.dart';
+export 'pokemon_list_response.dart';
+export 'pokemon_list_result.dart';
+export 'pokemon_move.dart';
+export 'pokemon_species.dart';
+export 'pokemon_stat.dart';
+export 'pokemon_type_slot.dart';

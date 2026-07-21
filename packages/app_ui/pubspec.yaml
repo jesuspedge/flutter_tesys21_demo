@@ -1,0 +1,23 @@
+name: app_ui
+description: A brand-adaptable Flutter design system — tokens, theme, and generic widgets.
+version: 0.1.0+1
+publish_to: none
+
+environment:
+  sdk: ^3.12.2
+  flutter: ">=3.44.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  very_good_analysis: ^10.3.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo_white.png
+    - assets/logo_white.svg

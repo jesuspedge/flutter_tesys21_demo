@@ -1,0 +1,9 @@
+targets:
+  $default:
+    builders:
+      json_serializable:
+        options:
+          # Ignore unknown keys in the API responses instead of throwing.
+          create_to_json: true
+          explicit_to_json: true
+          field_rename: none

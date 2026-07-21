@@ -1,0 +1,23 @@
+# Launcher icon generation. Run: dart run flutter_launcher_icons
+#
+# Source images are design deliverables — see assets/branding/README.md for the
+# canvas sizes and safe zones they must satisfy.
+#
+# The color below duplicates AppColors.primary
+# (packages/app_ui/lib/src/colors/app_colors.dart) because Gradle and Xcode
+# cannot resolve a Dart constant. Keep the two in sync.
+flutter_launcher_icons:
+  image_path: "assets/branding/app_icon.png"
+
+  android: "ic_launcher"
+  min_sdk_android: 21
+  adaptive_icon_background: "#dc0a2d"
+  adaptive_icon_foreground: "assets/branding/app_icon_foreground.png"
+  # The foreground is already padded for the adaptive safe zone.
+  adaptive_icon_foreground_inset: 0
+  # Android derives the themed icon from the alpha channel, so the foreground
+  # doubles as the monochrome layer.
+  adaptive_icon_monochrome: "assets/branding/app_icon_foreground.png"
+
+  ios: true
+  remove_alpha_ios: true

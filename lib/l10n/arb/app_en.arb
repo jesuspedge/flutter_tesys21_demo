@@ -1,0 +1,111 @@
+{
+  "@@locale": "en",
+  "appTitle": "Pokédex",
+  "@appTitle": {
+    "description": "Application title shown in the app bar"
+  },
+  "themeToggleTooltip": "Toggle theme",
+  "@themeToggleTooltip": {
+    "description": "Tooltip for the app bar button that switches between the light and dark themes"
+  },
+  "languageToggleTooltip": "Change language",
+  "@languageToggleTooltip": {
+    "description": "Tooltip for the app bar button that switches between English and Spanish"
+  },
+  "searchHint": "Search Pokémon",
+  "@searchHint": {
+    "description": "Placeholder text for the Pokémon search field"
+  },
+  "sortTooltip": "Sort",
+  "@sortTooltip": {
+    "description": "Tooltip for the sort menu button"
+  },
+  "sortByTitle": "Sort by:",
+  "@sortByTitle": {
+    "description": "Header shown at the top of the sort menu"
+  },
+  "sortByNumber": "Number",
+  "@sortByNumber": {
+    "description": "Sort option: order by national dex number"
+  },
+  "sortByName": "Name",
+  "@sortByName": {
+    "description": "Sort option: order alphabetically by name"
+  },
+  "emptyResults": "No Pokémon found",
+  "@emptyResults": {
+    "description": "Message shown when a search returns no Pokémon"
+  },
+  "genericError": "Something went wrong",
+  "@genericError": {
+    "description": "Generic error message shown when loading fails"
+  },
+  "retry": "Retry",
+  "@retry": {
+    "description": "Label for the button that retries a failed load"
+  },
+  "detailAbout": "About",
+  "@detailAbout": {
+    "description": "Title of the About section on the detail screen"
+  },
+  "detailWeight": "Weight",
+  "@detailWeight": {
+    "description": "Label for the weight column in the About section"
+  },
+  "detailHeight": "Height",
+  "@detailHeight": {
+    "description": "Label for the height column in the About section"
+  },
+  "detailMoves": "Moves",
+  "@detailMoves": {
+    "description": "Label for the moves column in the About section"
+  },
+  "detailWeightValue": "{value} kg",
+  "@detailWeightValue": {
+    "description": "Formatted weight with kilograms unit",
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "6.9"
+      }
+    }
+  },
+  "detailHeightValue": "{value} m",
+  "@detailHeightValue": {
+    "description": "Formatted height with meters unit",
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "0.7"
+      }
+    }
+  },
+  "detailBaseStats": "Base Stats",
+  "@detailBaseStats": {
+    "description": "Title of the Base Stats section on the detail screen"
+  },
+  "statHp": "HP",
+  "@statHp": {
+    "description": "Short label for the HP base stat"
+  },
+  "statAttack": "Attack",
+  "@statAttack": {
+    "description": "Short label for the Attack base stat"
+  },
+  "statDefense": "Defense",
+  "@statDefense": {
+    "description": "Short label for the Defense base stat"
+  },
+  "statSpecialAttack": "Sp. Atk",
+  "@statSpecialAttack": {
+    "description": "Short label for the Special Attack base stat"
+  },
+  "statSpecialDefense": "Sp. Def",
+  "@statSpecialDefense": {
+    "description": "Short label for the Special Defense base stat"
+  },
+  "statSpeed": "Speed",
+  "@statSpeed": {
+    "description": "Short label for the Speed base stat"
+  }
+}
